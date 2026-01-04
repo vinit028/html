@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="/submit">
+        <label>
+            Username: <input type="text" 
+            placeholder="Email or Username"
+            name="Username">
+        </label><br>
+
+        <label>
+            Password: <input type="password" 
+            name="password"
+            required>
+        </label><br>
+
+        Date: <input type="date"><br>
+        File: <input type="file"><br>
+        Color: <input type="color"><br>
+        Salary Range: <input type="range"><br>
+        Button: <input type="button" value="For fun"><br><hr>
+
+        Select your gender:<br>
+        <label>
+            Male <input type="radio" name="gender" value="male"><br>
+        </label>
+        <label>
+            Female <input type="radio" name="gender" value="female"><br>
+        </label>
+        <label>
+            Other <input type="radio" name="gender" value="other"><br>
+        </label><hr>
+
+        Select your programming languages:<br>
+        <label>
+            C <input type="checkbox" name="languages">
+        </label><br>
+        <label>
+            C++ <input type="checkbox" name="languages">
+        </label><br>
+        <label>
+            Java <input type="checkbox" name="languages">
+        </label><br>
+        <label>
+            Python <input type="checkbox" name="languages">
+        </label><br><hr>
+
+        Select your country:
+        <select name="Country" id="country">
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="canada">Canada</option>
+            <option value="uk">UK</option>
+            <option value="australia">Australia</option>
+        </select><br>
+
+        <textarea name="comments" cols="30" rows="3">
+        Your comments here...
+        </textarea><br>
+        <input type="submit">
+    </form>
+</body>
+</html>
